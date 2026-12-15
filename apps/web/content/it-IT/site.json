@@ -1,0 +1,193 @@
+{
+  "meta": {
+    "title": "Bimbumbau Toelettatura | Cantù",
+    "description": "Toelettatura professionale per cani a Cantù: tagli commerciali, finitura a forbice, stripping e trattamenti per il mantello. Contatto diretto per gli appuntamenti."
+  },
+  "brand": {
+    "name": "Bimbumbau Toelettatura",
+    "wordmark": "Bimbumbau",
+    "subtitle": "Toelettatura · Cantù",
+    "phone": "+393460915090",
+    "phoneLabel": "+39 346 091 5090",
+    "email": "bimbumbau90@gmail.com",
+    "address": "Via Corbetta 9/A, 22063 Cantù (CO)",
+    "whatsapp": "https://wa.me/393460915090",
+    "instagram": "https://www.instagram.com/bimbumbau_toelettatura/",
+    "facebook": "https://www.facebook.com/nevelucky90/",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Bimbumbau+Toelettatura+Via+Corbetta+9+A+Cantu",
+    "postal": {
+      "streetAddress": "Via Corbetta 9/A",
+      "addressLocality": "Cantù",
+      "postalCode": "22063",
+      "addressRegion": "CO",
+      "addressCountry": "IT"
+    }
+  },
+  "nav": [
+    {
+      "label": "Inizio",
+      "href": "#inizio"
+    },
+    {
+      "label": "Servizi",
+      "href": "#servizi"
+    },
+    {
+      "label": "Il mantello",
+      "href": "#cura"
+    },
+    {
+      "label": "Dal profilo",
+      "href": "#video"
+    },
+    {
+      "label": "Prodotti",
+      "href": "#prodotti"
+    },
+    {
+      "label": "Contatti",
+      "href": "#contatti"
+    }
+  ],
+  "hero": {
+    "intro": "Una cura dedicata al pelo del tuo cane. Da Bimbumbau, a Cantù, trovi toelettatura professionale, tagli commerciali con finitura a forbice, stripping e trattamenti specifici per cute e mantello.",
+    "closing": "Il prossimo appuntamento, in salone.",
+    "action": "Chiedi un appuntamento",
+    "caption": "Scena illustrativa di toelettatura."
+  },
+  "services": {
+    "items": [
+      {
+        "title": "Toelettatura per cani",
+        "text": "Bagno e cura del mantello: racconta al salone il tipo di pelo e il servizio che cerchi.",
+        "action": "Parliamone"
+      },
+      {
+        "title": "Finitura a forbice",
+        "text": "Il profilo ufficiale presenta tagli commerciali con finitura a forbice. Chiedi quale soluzione è adatta al tuo cane.",
+        "action": "Chiedi informazioni"
+      },
+      {
+        "title": "Stripping",
+        "text": "Stripping professionale tra i servizi indicati dal salone. Puoi chiedere modalità, tempi e disponibilità.",
+        "action": "Contatta il salone"
+      },
+      {
+        "title": "Trattamenti per il mantello",
+        "text": "Trattamenti specifici per cute e mantello, indicati nella bio e raccontati nei post del profilo.",
+        "action": "Scopri dal profilo"
+      }
+    ]
+  },
+  "care": {
+    "title": "Il suo pelo,\nla sua cura.",
+    "intro": "Il tipo di mantello e il servizio desiderato sono un buon punto di partenza per parlare con il salone.",
+    "cards": [
+      {
+        "title": "Il servizio giusto",
+        "text": "Bagno, taglio commerciale, finitura a forbice e stripping: chiedi al salone quale servizio prenotare per il tuo cane.",
+        "photo": "19145879"
+      },
+      {
+        "title": "Un appuntamento dedicato",
+        "text": "Per prezzi e disponibilità, contatta direttamente Bimbumbau. Il profilo invita a prenotare e a rispettare l’orario concordato.",
+        "photo": "5042849"
+      },
+      {
+        "title": "Prodotti per il pelo",
+        "text": "Fruit of the Groomer by Iv San Bernard compare in un post del 21 settembre 2026. Verifica trattamenti, uso attuale e disponibilità con il salone.",
+        "photo": "29821060"
+      }
+    ],
+    "stripTitle": "Piccoli compagni,\nuna cura da scegliere insieme.",
+    "photoAlt": "Cane in una fotografia illustrativa."
+  },
+  "video": {
+    "title": "Dal salone,\ndal profilo.",
+    "text": "Lavori, momenti quotidiani e aggiornamenti pubblicati da Bimbumbau. Apri i contenuti originali su Instagram: ogni video conserva il suo contesto e la sua data.",
+    "action": "Guarda i video",
+    "detail": "Le fotografie di questa anteprima sono illustrative. I contenuti originali di Bimbumbau si aprono nei player Instagram e nei collegamenti al profilo.",
+    "closing": "Ci vediamo in salone.",
+    "items": [
+      {
+        "code": "Df9lNqtxnJW",
+        "title": "Asciugatura in salone · novembre 2026",
+        "role": "Un momento di toelettatura dal profilo, con una didascalia ironica.",
+        "photo": "29821060"
+      },
+      {
+        "code": "C2S3kmDq4dD",
+        "title": "Dal salone · gennaio 2024",
+        "role": "Un video del cane sul tavolo di toelettatura.",
+        "photo": "19145879"
+      },
+      {
+        "code": "C0rG0TJqbUs",
+        "title": "Un momento tranquillo · dicembre 2023",
+        "role": "Un video dal profilo, conservato con la sua data.",
+        "photo": "6931998"
+      },
+      {
+        "code": "DYz3wMYt0tz",
+        "title": "Aggiornamento · maggio 2026",
+        "role": "Il corso di aggiornamento raccontato dal profilo, non una certificazione dichiarata dal sito.",
+        "photo": "1044054"
+      },
+      {
+        "code": "Dg17f83IY-3",
+        "title": "Appuntamenti, con ironia · dicembre 2026",
+        "role": "Un video ironico sulle richieste prima di Natale.",
+        "photo": "18063895"
+      }
+    ]
+  },
+  "products": {
+    "title": "Fruit of the Groomer",
+    "text": "Nel post del 21 settembre 2026 Bimbumbau presenta la linea di trattamenti Fruit of the Groomer by Iv San Bernard. Tra le immagini compare il trattamento Amarena, indicato per cani a pelo corto.",
+    "note": "Contenuto datato dal profilo. Prezzi, uso attuale e disponibilità sono da confermare direttamente con il salone.",
+    "action": "Leggi il post originale",
+    "source": "https://www.instagram.com/bimbumbau_toelettatura/p/DdjVHnlDS02/"
+  },
+  "contactStory": {
+    "title": "Bimbumbau,\na Cantù.",
+    "left": "Il salone si trova in Via Corbetta 9/A. Per scegliere il servizio e conoscere tempi, prezzi e disponibilità, puoi chiamare o scrivere su WhatsApp.",
+    "right": "Sul profilo trovi lavori, video e aggiornamenti. Gli orari attuali non sono confermati in questa anteprima: chiedili direttamente al salone.",
+    "action": "Apri le indicazioni"
+  },
+  "closing": {
+    "title": "Il prossimo bagno?",
+    "text": "Scrivi al salone per il tuo appuntamento.",
+    "action": "Contatta Bimbumbau"
+  },
+  "footer": {
+    "menu": "Menu",
+    "address": "Dove siamo",
+    "hours": "Appuntamenti",
+    "hoursText": "Orari, prezzi e disponibilità da confermare direttamente con il salone.",
+    "emailAction": "Scrivi un’e-mail",
+    "note": "Anteprima indipendente e proposta di sito. Fotografie illustrative da Pexels e illustrazioni originali generate con IA: non identificano necessariamente il salone, il personale o i clienti. I video originali si aprono tramite Instagram.",
+    "credit": "Bimbumbau · proposta di sito",
+    "docs": "Documentazione"
+  },
+  "ui": {
+    "menu": "Menu",
+    "close": "Chiudi",
+    "bookShort": "Prenota",
+    "book": "Chiedi un appuntamento",
+    "pause": "Pausa animazioni",
+    "resume": "Riprendi animazioni",
+    "play": "Apri video",
+    "official": "Dal profilo ufficiale",
+    "visit": "Apri su Instagram",
+    "previous": "Video precedente",
+    "next": "Video successivo",
+    "illustration": "Immagine illustrativa, non un cliente del salone.",
+    "art": "Illustrazione originale generata con IA.",
+    "skip": "Vai al contenuto",
+    "phone": "Chiama",
+    "email": "E-mail",
+    "instagram": "Instagram",
+    "facebook": "Facebook",
+    "reduced": "Movimento ridotto"
+  }
+}

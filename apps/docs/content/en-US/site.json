@@ -1,0 +1,26 @@
+{
+  "title": "Bimbumbau \u2014 independent T0 preview",
+  "description": "Static proposal with source-backed grooming content and original native players.",
+  "sections": [
+    {
+      "title": "Scope and use",
+      "text": "Italian static appointment/contact page, no backend or data collection. Preview noindex; original third-party players open only on request."
+    },
+    {
+      "title": "Content and architecture",
+      "text": "Build-time JSON validated by Zod through CmsPort, JSON adapter, ContentFactory and ConfigManager; web/docs. Shift keys infra.cms.provider=json and CONFIG_PROVIDER=json."
+    },
+    {
+      "title": "Reference and motion",
+      "text": "Kindred Pet Care measured layout/960px responsive behavior, background blur, line entrances, alternating cards/mobile stack and photo parallax. Veterinary claims, staff and subscriptions replaced by verified grooming services, actual video entries and dated product information. Native CSS/scroll/WAAPI; manual pause and reduced motion flatten the experience."
+    },
+    {
+      "title": "Media provenance",
+      "text": "Licensed Pexels illustrative grooming film/photographs and independent AI pet line art; raw business images/videos of unresolved redistribution rights stay research-only. Original Instagram native players preserve attribution. No original-reference media published."
+    },
+    {
+      "title": "Limits and validation",
+      "text": "Current prices/hours not confirmed. Public WhatsApp catalogue requires login, contents unknown. Nine distinct Instagram images plus one historic Facebook business logo; two platform/placeholder images excluded; nine complete original videos. Optional tests/lint/coverage/Storybook disabled; build/export, direct reviews and Lighthouse required."
+    }
+  ]
+}
